@@ -1,0 +1,6 @@
+{
+  "name": "Helios FX",
+  "description": "Real-time 3D volumetric Pyro and VFX laboratory for explosion, fire, smoke, dust, rain, sparks, lightning, and 3D particle instancing with source emitters, element color controls, time-of-day sky lighting, and isolated multi-resolution rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
